@@ -1,0 +1,29 @@
+{
+  "jei.category.jei_mob_pawn.spawn_mob": "Mob Details",
+  "jei_mob_spawn.type.tooltip": "Type: %s",
+  "jei_mob_spawn.weight.tooltip": "Weight: %s",
+  "jei_mob_spawn.maxCount.tooltip": "Max Count: %s",
+  "jei_mob_spawn.minCount.tooltip": "Min Count: %s",
+  "jei_mob_spawn.spawnType.tooltip": "Spawn Type : %s",
+  "jei_mob_spawn.heightType.tooltip": "Height Map Type : %s",
+  "MobCategory.monster.name": "Monsters",
+  "MobCategory.creature.name": "Creatures",
+  "MobCategory.ambient.name": "Ambient",
+  "MobCategory.axolotls.name": "Axolotls",
+  "MobCategory.underground_water_creature.name": "Underground Water Creatures",
+  "MobCategory.water_creature.name": "Water Creatures",
+  "MobCategory.water_ambient.name": "Water Ambient",
+  "MobCategory.misc.name": "Miscellaneous",
+
+  "spawnType.ON_GROUND.name": "On Ground",
+  "spawnType.IN_WATER.name": "In Water",
+  "spawnType.NO_RESTRICTIONS.name": "No Restrictions",
+  "spawnType.IN_LAVA.name": "In Lava",
+
+  "heightType.WORLD_SURFACE_WG.name": "World Surface (WorldGen)",
+  "heightType.WORLD_SURFACE.name": "World Surface",
+  "heightType.OCEAN_FLOOR_WG.name": "Ocean Floor (WorldGen)",
+  "heightType.OCEAN_FLOOR.name": "Ocean Floor",
+  "heightType.MOTION_BLOCKING.name": "Motion Blocking",
+  "heightType.MOTION_BLOCKING_NO_LEAVES.name": "Motion Blocking (No Leaves)"
+}

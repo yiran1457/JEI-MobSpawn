@@ -1,0 +1,31 @@
+{
+  "jei.category.jei_mob_pawn.spawn_mob": "生物详情",
+  "jei_mob_spawn.type.tooltip": "生物 : %s",
+  "jei_mob_spawn.weight.tooltip": "权重 : %s",
+  "jei_mob_spawn.maxCount.tooltip": "最多数量 : %s",
+  "jei_mob_spawn.minCount.tooltip": "最少数量 : %s",
+  "jei_mob_spawn.spawnType.tooltip": "生成类型 : %s",
+  "jei_mob_spawn.heightType.tooltip": "高度图类型 : %s",
+  "MobCategory.monster.name": "敌对生物",
+  "MobCategory.creature.name": "动物",
+  "MobCategory.ambient.name": "环境生物",
+  "MobCategory.axolotls.name": "美西螈",
+  "MobCategory.underground_water_creature.name": "地下水域生物",
+  "MobCategory.water_creature.name": "水生生物",
+  "MobCategory.water_ambient.name": "水生环境生物",
+  "MobCategory.misc.name": "其他生物",
+
+
+  "spawnType.ON_GROUND.name": "在地面上",
+  "spawnType.IN_WATER.name": "在水中",
+  "spawnType.NO_RESTRICTIONS.name": "无限制",
+  "spawnType.IN_LAVA.name": "在熔岩中",
+
+
+  "heightType.WORLD_SURFACE_WG.name": "世界地表（世界生成）",
+  "heightType.WORLD_SURFACE.name": "世界地表",
+  "heightType.OCEAN_FLOOR_WG.name": "海底（世界生成）",
+  "heightType.OCEAN_FLOOR.name": "海底",
+  "heightType.MOTION_BLOCKING.name": "阻挡移动",
+  "heightType.MOTION_BLOCKING_NO_LEAVES.name": "阻挡移动（不含树叶）"
+}
